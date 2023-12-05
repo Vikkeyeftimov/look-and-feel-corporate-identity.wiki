@@ -7,7 +7,7 @@ Hier is alles te lezen over de voortgang van mijn project look-and-feel-corporat
 
 * [Analyseren](https://github.com/Vikkeyeftimov/look-and-feel-corporate-identity/wiki/1.-Analyseren)
 * [Ontwerpen](google.com)
-* [Bouwen]()
+* [Bouwen](https://github.com/Vikkeyeftimov/look-and-feel-corporate-identity/wiki/3.-Bouwen)
 * [Integreren]()
 * [Testen]()
 * [Feedback]()
