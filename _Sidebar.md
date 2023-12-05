@@ -5,6 +5,6 @@ Hier is alles te lezen over de voortgang van mijn project look-and-feel-corporat
 ***
 
 
-[analyseren](google.com)
+[analyseren](https://github.com/Vikkeyeftimov/look-and-feel-corporate-identity/wiki/1.-Analyseren)
 
 Bedankt voor het lezen van mijn wiki!
