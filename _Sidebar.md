@@ -11,4 +11,6 @@ Hier is alles te lezen over de voortgang van mijn project look-and-feel-corporat
 * [Integreren]()
 * [Testen]()
 * [Feedback]()
+
+***
 Bedankt voor het lezen van mijn wiki!
